@@ -1,0 +1,1 @@
+This is the home of MAZÉ, a personal project of an app to help my mom to organize things up in her work. This involves inventory control, order scheduling and price control, as well as profit and loss control.
